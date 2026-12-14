@@ -5,7 +5,7 @@ tags:
   - fælles-log
 ---
 
-<!-- Genereret af cos-rework/dnd-whisper/scripts/publish-faelles-log.mjs fra Foundrys Fælles log. Ret i Foundry. -->
+<!-- Genereret af cos-rework/dnd-whisper/scripts/publish-faelles-log.mjs fra vaultens reports/wild-faith-udvikling.md, indtil siden findes i Foundry. -->
 
 **Opdateret efter:** session 12 (10. december 2026). Bygget af Fælles log fra session 0 til 12 og de offentlige terningslag i Foundry. Alt herinde har stået i referaterne eller i chatten, så hver spiller må gerne rette og tilføje, hvad hans egen karakter har oplevet.
 

@@ -1,0 +1,132 @@
+---
+title: "Wild Faith — Udvikling og statistik"
+date: Udvikling og statistik
+tags:
+  - fælles-log
+---
+
+<!-- Genereret af cos-rework/dnd-whisper/scripts/publish-faelles-log.mjs fra Foundrys Fælles log. Ret i Foundry. -->
+
+**Opdateret efter:** session 12 (10. december 2026). Bygget af Fælles log fra session 0 til 12 og de offentlige terningslag i Foundry. Alt herinde har stået i referaterne eller i chatten, så hver spiller må gerne rette og tilføje, hvad hans egen karakter har oplevet.
+
+---
+
+## Gruppen hen over sessionerne
+
+- **Level:** 1 ved porten, **level 2** efter session 5, **level 3** ved trappen i session 10. Ireena steg som **paladin**
+- **Faldet til 0 HP:** **Kip 4 gange** (S3, to gange i S11, S12) og **Merian 1 gang** (S4). Ingen er død. Kip slap for varige skader efter S12
+- **Death saves:** Merian fejlede ét i S5. Kip fejlede ét og klarede ét i S11
+- **Kampe:** ulvene ved porten (S1), rustningen (S3), Boris, den hængte mand og Margaret (S4 og S5), kannibalerne (S7), skabningen i cellen (S8 og S9), Elizabeth (S10), greven (S11) og de seks skikkelser fra statuerne (S12)
+- **Dødsstød på de store:** **Varis** dræbte Boris (S5). **Merian** dræbte Elizabeth med ét hug (S10) og greven med et kritisk smite på **27 skade** (S11)
+
+## Det, Barovia har gjort ved dem
+
+| Session | Drømme, skræk, forbandelser og sår |
+|---|---|
+| S0 | Hele gruppen drømte den samme drøm på kroen |
+| S1 | Drømmen igen: vejen, tågen, portene og en gammel kvinde i et telt. Gruppen blev bestjålet, og **Ireena** blev slået bevidstløs og bundet |
+| S2 | **Ireena** og **Varis** fik ulvehjelmene på, og de kan ikke tages af. **Lea** er utilpas ved ulvene overalt i huset |
+| S3 | **Kip** faldt til 0 HP mod rustningen. Begge hjelme hviskede under kampen, og begge modstod |
+| S4 | **Merian** blev bidt af Boris og faldt til 0 HP |
+| S5 | **Merian** fejlede et death save, og bidet halverede hendes max HP. **Kip** og **Merian** kastede op af stanken. Hjelmen ville styre **Ireena**, og hendes medaljon holdt den tilbage. Hjelmen vendte **Varis** mod **Kip** |
+| S6 | **Ireena** sov dårligt og drømte, at hun var fanget i rav i et slot |
+| S7 | **Ireena** blev bidt af en kannibal og bærer nu **kannibalforbandelsen** |
+| S8 | **Merian** og **Varis** fejlede Horror ved døren til torturkammeret. Merian så blod på sine hænder i ti minutter, og **Varis** er i 90 timer overbevist om, at han er **inviteret gæst** i huset. Merian tog også 10 skade af kæden |
+| S9 | **Merian** fejlede Horror i mørket i ritualkammeret og var **blind af skræk** i 9 minutter. Hun kunne ikke mærke Morninglord. **Kip** faldt i søvn af den lilla gas |
+| S10 | **Kip** og **Lea** fejlede Horror foran Elizabeth. Kip blev overdrevent høflig og ville ikke slå først, og Lea måtte tælle i fem minutter. **Kip** rørte også ravskåret og fejlede et Charisma-save |
+| S11 | Greven bed **Merian** ned på 1 HP og bed **Kip** to gange. Greven lugtede noget af sit eget på Kip |
+| S12 | Et kritisk slag på 26 skade fældede **Kip**. Ulvehjelmene vågnede for både **Ireena** og **Varis**. Ireenas rav trækker mod Kips skår |
+
+## Horror-checks
+
+Et fejlet Horror-check giver en kort eller lang galskab. Her er dem, gruppen ikke har klaret:
+
+| Session | Hvem | Hvor | Galskab |
+|---|---|---|---|
+| S8 | **Merian** | døren til torturkammeret | **Blod der ikke vil vaskes af:** hun så blodet brede sig på hænderne og kunne ikke holde noget i ti minutter |
+| S8 | **Varis** | døren til torturkammeret | **Grevens gæst** (lang, 90 timer): han er inviteret og skylder sin vært god opførsel. Han vil ikke angribe greven, medmindre greven angriber først |
+| S9 | **Merian** | mørket i ritualkammeret | **Tåge i øjnene:** blind i 9 minutter |
+| S10 | **Kip** | foran Elizabeth | **Barovisk høflighed:** udsøgt høflig, slår ikke først og har disadvantage på angreb i fem minutter |
+| S10 | **Lea** | foran Elizabeth | **At tælle de døde:** hun måtte tælle noget hver tur i fem minutter |
+
+**Klaret:** hele gruppen holdt stand, da Kip faldt mod rustningen (S3). Kip, Lea og Varis klarede barneværelset (S4), og Lea holdt stand, da Varis' ulveansigt gik efter Kip (S5). Merian og Ireena klarede Elizabeth (S10), og Varis holdt stand, da tågen blev til greven (S11).
+
+## Karaktererne
+
+### Ireena
+
+- **Mærker:** ulvehjelmen (S2), kannibalforbandelsen (S7), drømmen om rav (S6). Hun er blevet slået bevidstløs (S1) og hjelmen har vågnet i hende to gange (S5, S12)
+- **Sådan har hun ændret sig:** hun kom ind i dalen som den rolige paladin, der delte vagter med Merian. Undervejs har hun hvisket navnene Petro og Adela, fået at vide af både Zintori og Igor, at hun ser bekendt ud, og mærket sit rav blive varmt ved børnetøjet i kisten. Hun blev alene hos skabningen og sang for den. Ved level 3 valgte hun paladinens vej, og nu trækker hendes rav mod Kips skår
+- **Foretrukne greb:** **Longsword**, **Eldritch Blast**, **Divine Smite** og **Armor of Agathys**
+
+### Merian
+
+- **Mærker:** Boris' bid og den halverede max HP (S5), to fejlede Horror-checks med blodet på hænderne (S8) og blindheden (S9), tavsheden fra Morninglord (S9), grevens bid (S11)
+- **Sådan har hun ændret sig:** ved porten gik hun direkte mod den nærmeste ulv, mens andre løb. Hun har siden været den, der står forrest og bløder mest. I mørket under huset kunne hun ikke mærke sin gud. Bagefter dræbte hun Elizabeth og greven, og greven kom efter hende med ordene øje for øje. Med sølvamuletten forsvandt følelsen af at blive set
+- **Foretrukne greb:** **Greatsword** (gruppens hårdeste slag), **Divine Smite** og **Lay on Hands**
+
+### Kip
+
+- **Mærker:** fire gange nede på 0 HP, faldgruben (S8), sovegassen (S9), et fejlet Horror-check foran Elizabeth (S10), ravskåret og det fejlede Charisma-save (S10)
+- **Sådan har han ændret sig:** han kom som tiggeren, der tager nattevagterne og læser, når andre sover. I huset blev han den, der finder tingene: stokken med R.R., pigeskoen i faldgruben, kisten med giftnålen. Han gav Willa hendes sko igen. Siden han tog ravskåret, har greven lugtet noget af sit eget på ham, og Ireenas rav søger mod ham. Han fik Heroic Inspiration for samtalen med Ireena om ravet
+- **Foretrukne greb:** **Crossbow, Hand** med **Sneak Attack**, **Rapier**, **Healing Hands** og **Light**. Gruppens flittigste Investigation
+
+### Lea
+
+- **Mærker:** frygten for hunde og ulve i et hus fuldt af ulve, og to ulvehjelmede rejsefæller (S2). Et fejlet Horror-check foran Elizabeth, hvor hun måtte tælle (S10)
+- **Sådan har hun ændret sig:** entertaineren fra kroerne har fundet ud af, at hendes musik virker i Barovia. Hendes melodi fik de dansende spøgelser til at følge hende (S3), hendes vuggevise fik skabningen til at falde til ro (S9), og det var hendes hånd, der trykkede den sidste flise og fik stemmen til at sige: Tak. Jeg kender dig nu. Hun er blevet gruppens healer, der vækker de faldne og holder Kip i live, og hun lagde en kappe om Willas skuldre
+- **Foretrukne greb:** **Cure Wounds**, **Healing Word**, **Bardic Inspiration**, **Vicious Mockery**, **Sacred Flame**, **Bane** og **Toll the Dead**
+
+### Varis
+
+- **Mærker:** ulvehjelmen (S2), hjelmen der vendte ham mod Kip (S5), et fejlet Horror-check og troen på at være grevens gæst i 90 timer (S8)
+- **Sådan har han ændret sig:** han fulgte gruppen på afstand, før han trådte frem, med ar der ikke alle sad udenpå. Han dræbte Boris og trak Merian ud af cellen. Siden S8 har han følt sig som husets gæst, og i kampen mod greven løftede han ikke en hånd mod ham. Han healede i stedet. Da sovegassen tog de andre i ritualkammeret, blev han stående
+- **Foretrukne greb:** **Crossbow, Heavy** med **Hunter's Mark**, **Ensnaring Strike**, **Cure Wounds** og **Goodberry**
+
+### Pyrax
+
+- **Mærker:** ingen sår eller forbandelser i referaterne. Han har været væk fra flere aftener end nogen anden
+- **Sådan har han ændret sig:** han afslog vinen ved porten af religiøse grunde og åndede kulde mod ulvene. Han bad for barnepigens sjæl, kendte reglen om de tre vampyrbid og bærer nu lægetasken med instrumenterne mærket J. S. Han har set til Merian efter mørket, og nu passer han på Willa oppe i huset
+- **Foretrukne greb:** **Sacred Flame**, **Healing Word** og dragens ånde
+
+---
+
+## Terningerne
+
+Tallene er talt fra de offentlige slag i Foundry-chatten i 11 af de 13 spilaftener (session 0, 1, 2, 3, 4, 7, 8, 9, 10, 11, 12). Session 5 og 6 er ikke gemt, og skjulte slag er ikke med. Et gennemsnit på en ærlig d20 ligger på **10,5**, og 1 slag ud af 20 bliver en naturlig 20 eller en naturlig 1.
+
+**Gruppen samlet:** **411** d20-slag, gennemsnit **10,7**, **21** naturlige 20'ere og **22** naturlige 1'ere.
+
+| Karakter | Aftener i chatten | d20-slag | Gennemsnit | Nat 20 | Nat 1 | Angrebsslag | Skade slået | Healing slået | Største slag |
+|---|---|---|---|---|---|---|---|---|---|
+| **Ireena** | 8 | 74 | 9,4 | 3 | 4 | 18 | 80 | 0 | **16** (Longsword, S7) |
+| **Merian** | 11 | 79 | 11,7 | 5 | 4 | 27 | 186 | 0 | **27** (Greatsword, S11) |
+| **Kip** | 11 | 120 | 10,5 | 5 | 4 | 19 | 120 | 7 | **18** (Sneak Attack, S12) |
+| **Lea** | 11 | 57 | 10,7 | 5 | 7 | 2 | 22 | 70 | **6** (Sacred Flame, S7) |
+| **Varis** | 10 | 73 | 11,0 | 3 | 3 | 23 | 136 | 35 | **12** (Crossbow, Heavy, S12) |
+| **Pyrax** | 4 | 8 | 11,4 | 0 | 0 | 0 | 15 | 9 | **8** (Sacred Flame, S4) |
+
+**Gruppens gennemsnitlige d20 aften for aften:**
+
+| Session | S0 | S1 | S2 | S3 | S4 | S7 | S8 | S9 | S10 | S11 | S12 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Gennemsnit | 9,8 | 11,1 | 11,3 | 10,6 | 9,9 | 10,6 | 10,0 | 10,9 | 10,9 | 11,0 | 10,7 |
+| Slag | 14 | 37 | 19 | 50 | 27 | 53 | 44 | 53 | 30 | 37 | 47 |
+
+## Yndlingsvåben, besværgelser og evner
+
+Talt fra chatten: hvor mange gange hvert våben eller hver evne blev slået med. En besværgelse uden et terningslag (Bane, Bless, Spare the Dying, Bardic Inspiration) kommer aldrig i chatten, så dem finder man i referaterne ovenfor.
+
+- **Ireena:** våben **Longsword** (13 angreb, 54 skade). Besværgelser og evner **Eldritch Blast** (5 angreb, 21 skade), **Divine Smite** (5 skade). Flest saves: Wisdom-save 9, Constitution-save 5. Flest checks: Perception 10, Investigation 10, Insight 3.
+- **Merian:** våben **Greatsword** (19 angreb, 161 skade), **Crossbow, Hand** (5 angreb, 14 skade), **Unarmed Strike** (1 angreb, 4 skade). Besværgelser og evner **Divine Smite** (7 skade). Flest saves: Constitution-save 10, Wisdom-save 3. Flest checks: Perception 6, Athletics 6, Insight 3.
+- **Kip:** våben **Crossbow, Hand** (11 angreb, 43 skade), **Rapier** (5 angreb, 15 skade), **Dagger** (3 angreb, 19 skade). Besværgelser og evner **Sneak Attack** (43 skade), **Healing Hands** (7 healing). Flest saves: Constitution-save 8, Wisdom-save 6. Flest checks: Investigation 25, Stealth 8, Constitution 7.
+- **Lea:** våben **Shortsword** (2 angreb). Besværgelser og evner **Sacred Flame** (12 skade), **Healing Word** (33 healing), **Cure Wounds** (37 healing), **Vicious Mockery** (5 skade). Flest saves: Constitution-save 11, Wisdom-save 5. Flest checks: Investigation 8, Performance 4, Perception 4.
+- **Varis:** våben **Crossbow, Heavy** (19 angreb, 95 skade), **Dagger** (2 angreb, 7 skade), **Longbow** (2 angreb). Besværgelser og evner **Hunter's Mark** (28 skade), **Cure Wounds** (35 healing), **Dreadful Strike** (6 skade). Flest saves: Constitution-save 9, Wisdom-save 8. Flest checks: Investigation 6, Athletics 4, Perception 3.
+- **Pyrax:** våben ingen i chatten. Besværgelser og evner **Sacred Flame** (15 skade), **Healing Word** (9 healing). Flest saves: Wisdom-save 2, Constitution-save 1. Flest checks: Investigation 2, Medicine 1.
+
+
+---
+
+## Om terningstatistikken
+
+Tallene er sjove at følge, og de fortæller mest om, hvem der slår hvad. Hvem der er heldig, siger de mindre om. En karakter med 60 d20-slag kan sagtens ligge et point over eller under 10,5 af ren tilfældighed, så forskellen mellem gruppens gennemsnit giver først mening efter mange flere aftener. Det mest sigende er antallet af slag pr. evne: Kip undersøger, Merian hugger, Lea healer og Varis skyder.

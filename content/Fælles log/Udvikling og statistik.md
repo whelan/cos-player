@@ -113,6 +113,15 @@ Tallene er talt fra de offentlige slag i Foundry-chatten i 11 af de 13 spilaften
 | Gennemsnit | 9,8 | 11,1 | 11,3 | 10,6 | 9,9 | 10,6 | 10,0 | 10,9 | 10,9 | 11,0 | 10,7 |
 | Slag | 14 | 37 | 19 | 50 | 27 | 53 | 44 | 53 | 30 | 37 | 47 |
 
+## Barovias terninger
+
+DM'ens slag for alt det, der har stået over for gruppen, også dem bag skærmen. De er talt sammen uden navne, bonusser eller mål, så de afslører intet om, hvem der slog, eller hvad der ligger foran jer. Healing, tabeller og skjulte checks er ikke med.
+
+- **Barovias d20:** **93** slag, gennemsnit **10,4**, **8** naturlige 20'ere og **6** naturlige 1'ere. Gruppens gennemsnit er **10,7**
+- **Angreb mod gruppen:** **57** angrebsslag, heraf **5** kritiske og **2** naturlige 1'ere
+- **Skade slået mod gruppen:** mindst **203** over **18** slag. Mange af fjendernes skadeslag står uden navn i chatten og er ikke talt med, så det rigtige tal er højere. Hårdeste slag: **26** skade (S12)
+- **Hvem slog bedst, aften for aften:** S1 Barovia (11,1 mod 11,9), S3 Barovia (10,6 mod 16,5), S4 Barovia (9,9 mod 10,8), S7 Wild Faith (10,6 mod 9,2), S8 Wild Faith (10,0 mod 9,5), S10 Wild Faith (10,9 mod 7,0), S11 Wild Faith (11,0 mod 10,4), S12 Wild Faith (10,7 mod 10,0)
+
 ## Yndlingsvåben, besværgelser og evner
 
 Talt fra chatten: hvor mange gange hvert våben eller hver evne blev slået med. En besværgelse uden et terningslag (Bane, Bless, Spare the Dying, Bardic Inspiration) kommer aldrig i chatten, så dem finder man i referaterne ovenfor.
@@ -129,4 +138,4 @@ Talt fra chatten: hvor mange gange hvert våben eller hver evne blev slået med.
 
 ## Om terningstatistikken
 
-Tallene er sjove at følge, og de fortæller mest om, hvem der slår hvad. Hvem der er heldig, siger de mindre om. En karakter med 60 d20-slag kan sagtens ligge et point over eller under 10,5 af ren tilfældighed, så forskellen mellem gruppens gennemsnit giver først mening efter mange flere aftener. Det mest sigende er antallet af slag pr. evne: Kip undersøger, Merian hugger, Lea healer og Varis skyder.
+Tallene er sjove at følge, og de fortæller mest om, hvem der slår hvad. Hvem der er heldig, siger de mindre om. En karakter med 60 d20-slag kan sagtens ligge et point over eller under 10,5 af ren tilfældighed, så forskellen mellem gruppens gennemsnit giver først mening efter mange flere aftener. Det mest sigende er antallet af slag pr. evne: Kip undersøger, Merian hugger, Lea healer og Varis skyder. Barovias terninger er færre, og de fleste falder i kamp, så de svinger mere fra aften til aften.

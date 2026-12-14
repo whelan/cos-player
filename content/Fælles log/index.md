@@ -20,3 +20,4 @@ Gruppens fælles logbog fra Foundry, session for session. Den nyeste står øver
 - **10. september 2026**: [[Fælles log/2026-09-10|Wild Faith — Session 2 Referat]]
 - **1. september 2026**: [[Fælles log/2026-09-01|Wild Faith — Session 1 Referat]]
 - **27. august 2026**: [[Fælles log/2026-08-27|Wild Faith — Session 0: Referat]]
+- **Udvikling og statistik**: [[Fælles log/Udvikling og statistik|Wild Faith — Udvikling og statistik]]

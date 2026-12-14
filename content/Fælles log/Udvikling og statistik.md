@@ -106,13 +106,6 @@ Tallene er talt fra de offentlige slag i Foundry-chatten i 11 af de 13 spilaften
 | **Varis** | 10 | 73 | 11,0 | 3 | 3 | 23 | 136 | 35 | **12** (Crossbow, Heavy, S12) |
 | **Pyrax** | 4 | 8 | 11,4 | 0 | 0 | 0 | 15 | 9 | **8** (Sacred Flame, S4) |
 
-**Gruppens gennemsnitlige d20 aften for aften:**
-
-| Session | S0 | S1 | S2 | S3 | S4 | S7 | S8 | S9 | S10 | S11 | S12 |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| Gennemsnit | 9,8 | 11,1 | 11,3 | 10,6 | 9,9 | 10,6 | 10,0 | 10,9 | 10,9 | 11,0 | 10,7 |
-| Slag | 14 | 37 | 19 | 50 | 27 | 53 | 44 | 53 | 30 | 37 | 47 |
-
 ## Barovias terninger
 
 DM'ens slag for alt det, der har stået over for gruppen, også dem bag skærmen. De er talt sammen uden navne, bonusser eller mål, så de afslører intet om, hvem der slog, eller hvad der ligger foran jer. Healing, tabeller og skjulte checks er ikke med.
@@ -120,7 +113,26 @@ DM'ens slag for alt det, der har stået over for gruppen, også dem bag skærmen
 - **Barovias d20:** **93** slag, gennemsnit **10,4**, **8** naturlige 20'ere og **6** naturlige 1'ere. Gruppens gennemsnit er **10,7**
 - **Angreb mod gruppen:** **57** angrebsslag, heraf **5** kritiske og **2** naturlige 1'ere
 - **Skade slået mod gruppen:** mindst **203** over **18** slag. Mange af fjendernes skadeslag står uden navn i chatten og er ikke talt med, så det rigtige tal er højere. Hårdeste slag: **26** skade (S12)
-- **Hvem slog bedst, aften for aften:** S1 Barovia (11,1 mod 11,9), S3 Barovia (10,6 mod 16,5), S4 Barovia (9,9 mod 10,8), S7 Wild Faith (10,6 mod 9,2), S8 Wild Faith (10,0 mod 9,5), S10 Wild Faith (10,9 mod 7,0), S11 Wild Faith (11,0 mod 10,4), S12 Wild Faith (10,7 mod 10,0)
+
+## Aften for aften
+
+Wild Faith mod Barovia, session for session: gennemsnittet af de naturlige d20'ere, naturlige 20'ere og 1'ere, hvem der slog højest, og aftenens hårdeste slag på hver side. Session 5 og 6 mangler i chatten.
+
+| Session | Wild Faith d20 | Nat 20 / 1 | Barovia d20 | Nat 20 / 1 | Højest | Wild Faiths hårdeste slag | Barovias hårdeste slag | Værd at huske |
+|---|---|---|---|---|---|---|---|---|
+| **S0** | 9,8 (14) | 0 / 0 | ingen | ingen | ingen kamp | ingen | ingen | ingen |
+| **S1** | 11,1 (37) | 2 / 2 | 11,9 (12) | 2 / 0 | **Barovia** | **4** Merian (Unarmed Strike) | **9** | ingen |
+| **S2** | 11,3 (19) | 0 / 1 | ingen | ingen | ingen kamp | ingen | ingen | ingen |
+| **S3** | 10,6 (50) | 3 / 2 | 16,5 (4) | 2 / 0 | **Barovia** | **11** Varis (Crossbow, Heavy) | **12** | 2 kritiske mod gruppen |
+| **S4** | 9,9 (27) | 3 / 1 | 10,8 (11) | 2 / 1 | **Barovia** | **8** Varis (Crossbow, Heavy) | ingen | 2 kritiske mod gruppen |
+| **S7** | 10,6 (53) | 5 / 6 | 9,2 (33) | 1 / 2 | **Wild Faith** | **16** Ireena (Longsword) | ingen | kritisk: Ireena (Longsword) |
+| **S8** | 10,0 (44) | 0 / 4 | 9,5 (2) | 0 / 0 | **Wild Faith** | ingen | ingen | ingen |
+| **S9** | 10,9 (53) | 2 / 1 | ingen | ingen | ingen kamp | ingen | ingen | ingen |
+| **S10** | 10,9 (30) | 3 / 1 | 7,0 (1) | 0 / 0 | **Wild Faith** | **15** Merian (Greatsword) | ingen | ingen |
+| **S11** | 11,0 (37) | 1 / 2 | 10,4 (23) | 0 / 2 | **Wild Faith** | **27** Merian (Greatsword) | **17** | kritisk: Merian (Greatsword). death save: Kip slog 6, Kip slog 13 |
+| **S12** | 10,7 (47) | 2 / 2 | 10,0 (7) | 1 / 1 | **Wild Faith** | **18** Kip (Sneak Attack) | **26** | kritisk: Kip (Crossbow, Hand). 1 kritisk mod gruppen |
+
+Tallet i parentes er antallet af d20-slag den aften, og Højest er den side, hvis d20'ere lå højest i gennemsnit. Et hårdeste slag er ét terningslag, så et smite eller et snigskud slået for sig tæller for sig. Barovias hårdeste slag tæller kun de skadeslag, der står med navn i chatten.
 
 ## Yndlingsvåben, besværgelser og evner
 

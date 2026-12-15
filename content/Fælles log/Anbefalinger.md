@@ -14,15 +14,15 @@ Jeg har spurgt AI om, hvad det er vi gør henholdsvis godt og dårligt og anbefa
 **1. I løser problemer uden at slås.** Det er gruppens største styrke.
 
 - Leas melodi fik de dansende spøgelser til at følge hende (session 3).
-- Igor blev behandlet venligt og gav jer sine nøgler (session 6).
-- Vuggevisen og Varis' pølser fik skabningen til at falde til ro (session 9).
+- [[Personer#Igor|Igor]] blev behandlet venligt og gav jer sine nøgler (session 6).
+- Vuggevisen og Varis' pølser fik [[Personer#Skabningen i torturkammeret|skabningen]] til at falde til ro (session 9).
 - I løste gåden med stjernerne, da I endelig fandt de slidte fordybninger foran alteret (session 9).
 
-**2. I samler spor grundigt.** Brevene fra Strahd, Elizabeth, Seward og greven, årstallet 723, støvet over den friske mad, J. S. på kniven og E. på krukkerne. Gruppen har et godt billede af husets historie.
+**2. I samler spor grundigt.** Brevene fra [[Personer#Kendt af omtale|Strahd]], [[Personer#Elizabeth Lugosi|Elizabeth]], [[Personer#Doctor John Seward|Seward]] og [[Personer#Grev Lugosi|greven]], årstallet [[Steder og ord#723|723]], støvet over den friske mad, J. S. på kniven og E. på krukkerne. Gruppen har et godt billede af husets historie.
 
-- Ireena så på både Merians og Willas bid og fandt ud af, at Willas sår er rene, som om nogen har passet på dem (session 12).
+- Ireena så på både Merians og [[Personer#Willa|Willas]] bid og fandt ud af, at Willas sår er rene, som om nogen har passet på dem (session 12).
 - Kip og Ireena holdt deres rav op mod hinanden og opdagede, at Ireenas trækker mod Kips (session 12).
-- I tog lidt af grevens støv med, så nogen, der ved mere, kan se på det senere (session 12).
+- I tog lidt af [[Steder og ord#Grevens støv|grevens støv]] med, så nogen, der ved mere, kan se på det senere (session 12).
 
 **3. I holder hinanden i live.** Merian, Kip og Varis har alle været nede eller tæt på, men ingen er død. Lea har båret meget af healingen, og Kip, Ireena og Pyrax har hjulpet til.
 
@@ -43,7 +43,7 @@ Jeg har spurgt AI om, hvad det er vi gør henholdsvis godt og dårligt og anbefa
 
 **1. I rører ved ting, før I ved, hvad de er.** Det er det mønster, der har kostet mest:
 
-- Vinen ved porten (session 1): bedøvet og røvet for alt.
+- Vinen ved [[Steder og ord#Barovias port|porten]] (session 1): bedøvet og røvet for alt.
 - De forbandede ulvehjelme (session 2): Varis og Ireena slås stadig med dem. De vågnede begge to igen i hallen (session 12).
 - Ireena åbnede alle ti krukker (session 8).
 - Kip rørte ved dragehovedet (session 9) og udløste gasfælden.
@@ -55,7 +55,7 @@ Jeg har spurgt AI om, hvad det er vi gør henholdsvis godt og dårligt og anbefa
 
 **3. I gætter, før I læser.** Ved gåden brugte I tre forkerte forsøg, før nogen tog ledetråden "der hvor kun den knælende ser den" alvorligt.
 
-**4. Mørket rammer jer igen og igen.** Merian kæmpede blind mod Boris og var blind igen i ritualkammeret. Gruppen har aldrig en fast plan for lys.
+**4. Mørket rammer jer igen og igen.** Merian kæmpede blind mod [[Personer#Boris|Boris]] og var blind igen i [[Steder og ord#Ritualkammeret|ritualkammeret]]. Gruppen har aldrig en fast plan for lys.
 
 **5. Ressourcerne bliver ikke brugt.** Gruppen hviler for sjældent, og I går videre med lav HP og tomme puljer.
 
@@ -68,3 +68,7 @@ Jeg har spurgt AI om, hvad det er vi gør henholdsvis godt og dårligt og anbefa
 2. **Angrib ikke det, der ikke angriber jer.**
 3. **Læs ledetråden, før I gætter.**
 4. **Brug bless **
+
+---
+
+Se også [[handouts/index|Fundne dokumenter]], [[Personer|Personer I har mødt]] og [[Steder og ord]].

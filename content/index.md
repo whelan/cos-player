@@ -46,6 +46,8 @@ Hele gruppens noter samles ét sted, så I kan læse tilbage gennem kampagnen n�
 
 **[[Personer|Personer I har mødt]]** samler dem, I kender ved navn, og det I ved om dem, med link til den session I mødte dem.
 
+**[[Steder og ord]]** samler byerne, stederne og de ord og ting, I er stødt på, og det I ved om dem.
+
 ---
 
 <div class="whisper">

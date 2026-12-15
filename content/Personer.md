@@ -6,7 +6,7 @@ title: Personer I har mødt
 
 # Personer I har mødt
 
-Dem, I har stået ansigt til ansigt med og kender navnet på, og det I ved om dem. Alt her stammer fra jeres egen [[Fælles log/index|Fælles log]]. Det, I gætter på, står som et gæt.
+Dem, I har stået ansigt til ansigt med og kender navnet på, og det I ved om dem. Steder og ord står på [[Steder og ord]]. Alt her stammer fra jeres egen [[Fælles log/index|Fælles log]]. Det, I gætter på, står som et gæt.
 
 ---
 
@@ -49,7 +49,7 @@ Husets herre. Hans portræt ser på jer med ligegyldighed. Andres breve kalder h
 - Spøgelset, I tror er ham, bukkede for Ireena, før det forsvandt.
 - I hans studerekammer ([[Fælles log/2026-11-26|Session 10]]) lå hans dagbog, hans kort over dalen og et bundt breve til Strahd, som han aldrig sendte. Han skriver, at han har båret Strahds breve til Vallaki og Krezk i tyve år.
 - Elizabeth sagde, at hendes mand **går nede i mørket nu**.
-- **Åbent:** hvor han er nu, og hvad han gør, nu hans kone er død.
+- **Mødt og død:** [[Fælles log/2026-12-03|Session 11]]. Han kom til jer som tåge i gangen ved fangekælderen. Han vidste, at Merian dræbte hans kone: *øje for øje, tand for tand.* Han bed Merian og Kip, og han kunne lugte noget af sit eget på Kip. **Merian gav ham dødsstødet**, og han blev til støv. I støvet lå hans nøgler, en sort kappe og en sølvamulet.
 
 ### Elizabeth Lugosi
 **Set:** som portræt fra [[Fælles log/2026-09-10|Session 2]], og formentlig som dansende spøgelse i [[Fælles log/2026-09-17|Session 3]]. **Mødt og død:** [[Fælles log/2026-11-26|Session 10]], bag hængelåsen i skatkammeret.
@@ -96,6 +96,24 @@ En bange mand, der har levet hernede længe. Han gav jer sit **nøgleknippe**, o
 - Han fortalte, at **monstret sidder låst i kælderen**, og at **køkkenet altid er fuldt**, selv om ingen laver maden.
 - Han sagde, at **Ireena ser bekendt ud**.
 - Han ville ikke gå med jer ud af huset.
+
+### Willa
+**Mødt:** [[Fælles log/2026-12-03|Session 11]], i en celle i fangekælderen.
+
+En ung pige fra landsbyen. Hun havde én rød sko, og skoen fra faldgruben var hendes, så Kip gav hende den. Hendes **mor** bor ved vejen i landsbyen.
+
+- Hver nat stod **han** ved gitteret, og hun vågnede svagere. Greven kom, hver gang hun sov.
+- Hun er bidt **to gange** i halsen. Sårene er helt rene, som om nogen har passet på dem.
+- Hun kender ikke Igor.
+- Hun venter oppe i huset med Pyrax.
+- **Åbent:** hvad de to bid betyder for hende, nu greven er død.
+
+### Skabningen i torturkammeret
+**Mødt:** [[Fælles log/2026-11-12|Session 8]].
+
+En skabning med syninger over hele kroppen, lænket til en stol bag et gitter. Den kan hverken tale, skrive eller forstå tegnsprog. Den er bange og falder til ro ved en mild stemme og ved Leas vuggevise. I gav den pølser. Den slog Merian med kæden, da hun ville hugge den fri. Igor fortalte om et **monster** låst inde i kælderen, og I tror, det er den.
+
+- **Åbent:** hvad den er, og om den kan reddes.
 
 ### Stoker
 **Mødt:** [[Fælles log/2026-09-17|Session 3]], gemt under cimbaloet.

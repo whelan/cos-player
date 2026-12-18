@@ -36,7 +36,9 @@ Byen i dalens hjerte. Greven skrev i sine usendte breve, at han i tyve år har b
 ### Krezk
 **Hørt:** [[Fælles log/2026-09-01|Session 1]] og i grevens breve.
 
-Den vestligste by. Der bor en **abbed**, som greven ville betro sin datter **Bela** til. Elizabeth skrev til Strahd, at greven troede, familien skulle til Krezk for at besøge abbeden.
+Den vestligste by. Der bor en **abbed**, som greven ville betro sin datter **Bela** til. Elizabeth skrev til Strahd, at greven troede, familien skulle til Krezk for at besøge abbeden. Grevens brev til Bela fra skuffen i hans kiste sender hende derop ([[Fælles log/2026-12-17|Session 13]]).
+
+- **Åbent:** er Bela stadig hos abbeden?
 
 - **Åbent:** er det værd at rejse dertil?
 
@@ -127,7 +129,19 @@ Celler under huset med et skelet, blod og slæbespor. Her fandt I Willa.
 
 Statuer bag gitre. Ud af dem gled seks gennemsigtige skikkelser, én for hver runde, og I nedkæmpede dem alle. En dør fra hallen fører til en trappe nedad.
 
-- **Åbent:** hvad der venter for foden af trappen.
+- For foden af trappen ligger grevens hule ([[Fælles log/2026-12-17|Session 13]]).
+
+### Grevens hule
+**Besøgt:** [[Fælles log/2026-12-17|Session 13]].
+
+Et vældigt rum med en sarkofag på en ø, et jerngitter rundt om i stedet for gulv og flagermusstatuer af sten ved indgangen. Det lugter af gammelt blod. Kisten er foret med rødt fløjl og tom, og nogen har ligget i den mange gange. På låget lå Strahds kort, *"Tak for arbejdet"*, og i skuffen under den guld og brevet til Bela. Gitteret brast under Merian, og under det ligger et skelet. En væg kan skubbes ind til cellen i fangekælderen, og derfra fører en stige op til stueetagen.
+
+### Slægtens krypt
+**Besøgt:** [[Fælles log/2026-12-17|Session 13]].
+
+Lugosi-slægtens kister bag hver sin port. **Sir Spensers** kiste med verset og ånden med gåden. **Sir Lugosis** grav, hvor porten var smurt og gulvet slidt af knæ, og hvor Kip fandt en skjult lem. En ødelagt sarkofag med spind, hvor en kæmpeedderkop boede.
+
+- **Åbent:** hvem der har knælet ved Sir Lugosis grav.
 
 ---
 
@@ -186,6 +200,11 @@ Graveret på kården i stokken med ravnekraniet, som Kip fandt i en garderobe ([
 **E. L.** står på fløjteetuiet og bønnebogen, formentlig Elizabeth Lugosi. **J. S.** står på de fine instrumenter i torturkammeret. Pyrax bærer dem nu. **E.** står på krukkerne med nummer og dato.
 
 - **Åbent:** hvem J. S. og E. er.
+
+### Sølvdragens Orden
+Fra indskriften på Sir Lugosis grav: *Faldt ved slaget ved Berez. Ridder af Sølvdragens Orden* ([[Fælles log/2026-12-17|Session 13]]). I graven lå en falmet stofrest med en sølvdrage, som Kip bærer til Pyrax, og et meget langt sværd, som Merian bærer.
+
+- **Åbent:** hvad Sølvdragens Orden er, hvor **Berez** ligger, og hvad sværdet er.
 
 ### Grevens støv
 Greven blev til støv, da Merian gav ham dødsstødet ([[Fælles log/2026-12-03|Session 11]]). I støvet lå hans nøgler, den sorte kappe og sølvamuletten, og to af jer tog lidt af støvet med.

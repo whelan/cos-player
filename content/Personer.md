@@ -49,6 +49,7 @@ Husets herre. Hans portræt ser på jer med ligegyldighed. Andres breve kalder h
 - Spøgelset, I tror er ham, bukkede for Ireena, før det forsvandt.
 - I hans studerekammer ([[Fælles log/2026-11-26|Session 10]]) lå hans dagbog, hans kort over dalen og et bundt breve til Strahd, som han aldrig sendte. Han skriver, at han har båret Strahds breve til Vallaki og Krezk i tyve år.
 - Elizabeth sagde, at hendes mand **går nede i mørket nu**.
+- I skuffen under hans kiste i hulen lå 180 guldmønter med Lugosi-våbenet og hans brev til datteren **Bela**, som sender hende til **Krezk** ([[Fælles log/2026-12-17|Session 13]]).
 - **Mødt og død:** [[Fælles log/2026-12-03|Session 11]]. Han kom til jer som tåge i gangen ved fangekælderen. Han vidste, at Merian dræbte hans kone: *øje for øje, tand for tand.* Han bed Merian og Kip, og han kunne lugte noget af sit eget på Kip. **Merian gav ham dødsstødet**, og han blev til støv. I støvet lå hans nøgler, en sort kappe og en sølvamulet.
 
 ### Elizabeth Lugosi
@@ -96,6 +97,8 @@ En bange mand, der har levet hernede længe. Han gav jer sit **nøgleknippe**, o
 - Han fortalte, at **monstret sidder låst i kælderen**, og at **køkkenet altid er fuldt**, selv om ingen laver maden.
 - Han sagde, at **Ireena ser bekendt ud**.
 - Han ville ikke gå med jer ud af huset.
+- **[[Fælles log/2026-12-17|Session 13]]:** I vækkede ham i hans værelse. Væsenet i cellen er **grevens eksperiment**. Herren lavede det og lappede det fra dag til dag, og Igor fodrer det hver dag med kød og grønsager. I fortalte ham, at herren er rejst på en lang rejse, og han sagde: *"Okay jeg passer på huset."* Krypten er **herrens slægt**, og der må han ikke gå.
+- Om grevinden sagde han: *"Hun var sød … de slog hende ihjel."* **Åbent:** hvem han mener med "de".
 
 ### Willa
 **Mødt:** [[Fælles log/2026-12-03|Session 11]], i en celle i fangekælderen.
@@ -105,7 +108,7 @@ En ung pige fra landsbyen. Hun havde én rød sko, og skoen fra faldgruben var h
 - Hver nat stod **han** ved gitteret, og hun vågnede svagere. Greven kom, hver gang hun sov.
 - Hun er bidt **to gange** i halsen. Sårene er helt rene, som om nogen har passet på dem.
 - Hun kender ikke Igor.
-- Hun venter oppe i huset med Pyrax.
+- Hun venter oppe i huset med Pyrax, også under hele [[Fælles log/2026-12-17|Session 13]].
 - **Åbent:** hvad de to bid betyder for hende, nu greven er død.
 
 ### Skabningen i torturkammeret
@@ -113,12 +116,18 @@ En ung pige fra landsbyen. Hun havde én rød sko, og skoen fra faldgruben var h
 
 En skabning med syninger over hele kroppen, lænket til en stol bag et gitter. Den kan hverken tale, skrive eller forstå tegnsprog. Den er bange og falder til ro ved en mild stemme og ved Leas vuggevise. I gav den pølser. Den slog Merian med kæden, da hun ville hugge den fri. Igor fortalte om et **monster** låst inde i kælderen, og I tror, det er den.
 
-- **Åbent:** hvad den er, og om den kan reddes.
+- **[[Fælles log/2026-12-17|Session 13]]:** Kip så på stingene. Det er halvdødt kød, og intet menneske kunne overleve sådan. Igor kalder den **grevens eksperiment**: herren lavede den og lappede den, og Igor fodrer den hver dag. I lod den blive i lænkerne.
+- **Åbent:** hvad der bliver af den og Igor, når I går.
+
+### Sir Spenser
+**Mødt:** [[Fælles log/2026-12-17|Session 13]], som ånd over sin kiste i krypten.
+
+En ridder, hvis kiste bærer et vers om en mand, der holdt, hvad han lovede, til han faldt. Hans ånd stillede jer en gåde, og I svarede **et løfte**. Han hilste og sagde: *"Hvad man lovede, holdt man."* Hans velsignelse kom for sent til at gøre nytte hernede.
 
 ### Stoker
 **Mødt:** [[Fælles log/2026-09-17|Session 3]], gemt under cimbaloet.
 
-En hund med navnet på halsbåndet. Varis lokkede ham frem med en pølse, og han følger nu gruppen. Han ventede i det store rum over kampgraven, sidst I så ham.
+En hund med navnet på halsbåndet. Varis lokkede ham frem med en pølse, og han følger nu gruppen. I [[Fælles log/2026-12-17|Session 13]] løb han logrende hen til Lea oppe i huset og gik forrest ned mod krypten, indtil han ikke ville længere.
 
 ---
 
@@ -126,8 +135,9 @@ En hund med navnet på halsbåndet. Varis lokkede ham frem med en pølse, og han
 
 Navne, I har læst eller hørt, uden at have mødt personen.
 
-- **Strahd von Zarovich**: Barovias herre. Sagnene siger, han døde for mange år siden og nu er udød. Han skrev selv til greven, og Elizabeth skrev til ham. Greven skrev breve til ham, som aldrig blev sendt.
-- **Bela**: Elizabeth og grevens datter. Hun og barnepigen var forsvundet, da lægen skrev sit sidste brev. Elizabeth spurgte stadig efter hende.
+- **Strahd von Zarovich**: Barovias herre. Sagnene siger, han døde for mange år siden og nu er udød. Han skrev selv til greven, og Elizabeth skrev til ham. Greven skrev breve til ham, som aldrig blev sendt. På låget af grevens kiste lå et kort under hans segl: *"Tak for arbejdet"* ([[Fælles log/2026-12-17|Session 13]]). **Åbent:** hvem det takker.
+- **Bela**: Elizabeth og grevens datter, babyen fra barnepigens brev. Hun og barnepigen var forsvundet, da lægen skrev sit sidste brev. Elizabeth spurgte stadig efter hende. Grevens brev til hende, fundet i [[Fælles log/2026-12-17|Session 13]], sender hende til **Krezk**. Kip har brevet.
+- **Sir Lugosi**: navnet på en grav i krypten. *Faldt ved slaget ved Berez. Ridder af Sølvdragens Orden.* I graven lå knogler, en stofrest med en sølvdrage og et meget langt sværd ([[Fælles log/2026-12-17|Session 13]]).
 - **Abbeden i Krezk**: den, greven ville betro Bela til.
 - **Karvi**: en elver, Lungari nævnte på kroen.
 - **Den gamle kvinde fra drømmen**: hun bad jer gå gennem Barovias porte og finde hende. I kender endnu ikke hendes navn.

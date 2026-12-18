@@ -8,7 +8,13 @@ title: Fundne dokumenter
 
 # Fundne dokumenter
 
-Breve, dagbogsblade og sedler, I har fundet og læst ved bordet, samlet under den aften, de dukkede op. Nyeste øverst. I alt 12.
+Breve, dagbogsblade og sedler, I har fundet og læst ved bordet, samlet under den aften, de dukkede op. Nyeste øverst. I alt 13.
+
+## Session 13 · 17. december 2026
+
+*Referat: [[Fælles log/2026-12-17|Wild Faith — Session 13 Referat]]*
+
+- **[[letter-to-bela|Brevet til Bela]]**
 
 ## Session 10 · 26. november 2026
 

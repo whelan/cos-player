@@ -50,7 +50,7 @@ Et fejlet Horror-check giver en kort eller lang galskab. Her er dem, gruppen ikk
 | S10 | **Kip** | foran Elizabeth | **Barovisk høflighed:** udsøgt høflig, slår ikke først og har disadvantage på angreb i fem minutter |
 | S10 | **Lea** | foran Elizabeth | **At tælle de døde:** hun måtte tælle noget hver tur i fem minutter |
 
-**Klaret:** hele gruppen holdt stand, da Kip faldt mod rustningen (S3). Kip, Lea og Varis klarede barneværelset (S4), og Lea holdt stand, da Varis' ulveansigt gik efter Kip (S5). Merian og Ireena klarede Elizabeth (S10), og Varis holdt stand, da tågen blev til greven (S11).
+**Klaret:** hele gruppen holdt stand, da Kip faldt mod rustningen (S3). Kip, Lea og Varis klarede barneværelset (S4), og Lea holdt stand, da Varis' ulveansigt gik efter Kip (S5). Merian og Ireena klarede Elizabeth (S10), og Varis holdt stand, da tågen blev til greven (S11). Merian, Lea og Kip holdt stand, da hjelmen vendte Varis mod Merian (S13).
 
 ## Karaktererne
 

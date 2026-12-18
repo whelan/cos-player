@@ -7,6 +7,7 @@ title: Fælles log
 Gruppens fælles logbog fra Foundry, session for session. Den nyeste står øverst.
 
 - **Udvikling og statistik**: [[Fælles log/Udvikling og statistik|Wild Faith — Udvikling og statistik]]
+- **17. december 2026**: [[Fælles log/2026-12-17|Wild Faith — Session 13 Referat]]
 - **10. december 2026**: [[Fælles log/2026-12-10|Wild Faith — Session 12 Referat]]
 - **Anbefalinger**: [[Fælles log/Anbefalinger|Session Anbefalinger]]
 - **3. december 2026**: [[Fælles log/2026-12-03|Wild Faith — Session 11 Referat]]

@@ -48,6 +48,8 @@ Hele gruppens noter samles ét sted, så I kan læse tilbage gennem kampagnen n�
 
 **[[Steder og ord]]** samler byerne, stederne og de ord og ting, I er stødt på, og det I ved om dem.
 
+**[[Hent kampagnen]]** viser, hvordan du henter alt herfra til din egen computer, til Obsidian eller til en AI, og hvordan du får besked, når der kommer nyt.
+
 ---
 
 <div class="whisper">

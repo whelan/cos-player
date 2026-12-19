@@ -3,10 +3,11 @@ import * as Component from "./quartz/components"
 import { FileTrieNode } from "./quartz/util/fileTrie"
 
 /**
- * Pages under content/unlisted/ build and are reachable by direct URL (for a
- * DM to hand a specific player, the same way Ireena's PC briefing or a
- * background hook is shared 1:1), but this filterFn hides the whole folder
- * from the Explorer sidebar tree. They're also excluded from
+ * Pages under content/unlisted/ build and are reachable by direct URL, but
+ * this filterFn hides the whole folder from the Explorer sidebar tree.
+ * WARNING: the repo itself is public and players clone it, so "unlisted"
+ * only hides a page from the site. Never put per-player or secret material
+ * there (see README, "What's published"). They're also excluded from
  * Search/Sitemap/RSS/Graph via a matching check in
  * quartz/plugins/emitters/contentIndex.tsx — keep the two in sync.
  *

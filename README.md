@@ -30,6 +30,12 @@ Deliberately **not** published: the DM vault itself, the private Ireena player
 briefing, and the Count's Manor handouts (those are DM-gated props handed out at
 the table).
 
+**Everything in `content/` is for every player.** The repo is public and players
+are told to clone it (`content/Hent kampagnen.md`), so a page hidden from the site
+(e.g. under `content/unlisted/`) is still readable by anyone with the repo. Never
+put per-player material here: Ireena's briefing, personal background hooks and
+whispers go to that player directly from the DM.
+
 ### The site is in Danish — the DM vault isn't
 
 The published pages here are a **Danish localization**, not 1:1 copies. The DM

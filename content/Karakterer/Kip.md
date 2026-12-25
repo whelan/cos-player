@@ -445,6 +445,26 @@ Hele referatet: [[Fælles log/2026-12-03|Session 11]]
 
 Kip vejede en løs sten i hånden og lod den gå ned ad trappen. Kip satte sig på hug og rørte ved trinene. Kip ville have faklen med. Kip tog sit værktøj frem og fik låsen til at give sig. Kip så på den og vidste, hvor den anden var. Kip fik cellen op, og lågen gav sig i hængslerne med et klang. Kip rakte hende den røde sko, og hun lagde sine små arme om ham. De satte hende i midten, Kip forrest og de andre i en ring om hende, og gik mod trappen. Greven vendte sig mod Kip, som havde skudt efter ham. Kip var så lille, at han smuttede to gange, før greven fik fat. Så flammede Kip op som en lille sol. I Kips lys skinnede Merians medaljon endnu stærkere, og hendes næste hug gik dybt. Greven trak Kip helt ind til sig og snusede. Kip vidste godt, hvad han mente. Kip blev hvid i ansigtet og lagde sig ned, og hans lys døde. Varis pressede et bær ind mellem Kips læber, mens han hang i grevens greb. Kip tog nøglerne, Lea kappen og Merian sølvamuletten.
 
+### Det sagde Kip
+
+Udvalgt fra optagelsen, kortet af og rettet for hørefejl.
+
+- Trappen ser utrolig stejl ud. Jeg går et trin ned, sætter mig på knæ og rører ved den for at se, om der er noget glat på den.
+- Vi kan godt gå ned ad trappen, forsigtigt og en ad gangen. Jeg går først. De andre er nogle tøsedrenge.
+- Jeg tager faklen med mig. Den sidder fast.
+- Jeg lister langs muren.
+- Der er en fange bag denne dør. Husk, hvordan det plejer at gå med de fanger, vi har prøvet at befri før.
+- Jeg undersøger døren. Nu lader jeg den være låst op og rører den ikke mere.
+- Jeg kan mærke en undead derinde.
+- Jeg vil gerne rose din selvkontrol, at du ikke bare går ind og slår alting ihjel.
+- Jeg tager imod. Det er sjældent, jeg får et kram.
+- Hun har været væk fra sin familie i flere dage. Jeg tror, den største fare er herinde i huset.
+- Har vi ikke undersøgt alt hernede endnu?
+- Tænker du, at vi skal undersøge ruinen, mens vi har en pige på slæb?
+- Jeg vil finde de mest sikre veje op.
+- I fremtiden skal vi huske at undersøge, om en dør lukker bag os, før vi går gennem den.
+- Jeg ryster for meget. Han er større end noget, jeg nogensinde har set.
+
 ### Slag i Foundry
 
 - 17.05 · Dexterity Check: **8** (1d20 + 3)
@@ -497,6 +517,14 @@ Hele referatet: [[Fælles log/2026-11-19|Session 9]]
 
 Kip foreslog, at de gik og kom tilbage, når den var faldet til ro. Kip lånte nøglerne af Ireena og låste døren. Kip gik ind langsomt og opmærksomt og lagde hænderne på det ene dragehoved. Kip opdagede, at fliserne kunne drejes, og gik hen mod dem. Kun det blå skær fra Kips lys på Leas spyd var tilbage, og det nåede ikke længere end en armslængde, før røgen åd det. Lea fandt nøglerne hos Kip, men døren havde intet nøglehul. Hun og Kip gik ordene i bogen igennem, ét efter ét, og blev enige om, at svaret måtte være stjernerne.
 
+### Det sagde Kip
+
+Udvalgt fra optagelsen, kortet af og rettet for hørefejl.
+
+- Man kan da heller ikke lade jer være alene et øjeblik. Så snart man undersøger noget andet, laver I ballade.
+- Jeg vil undersøge øjnene på dragerne. Der må være en knap.
+- Skal vi komme videre? Det er et sted, der ikke er godt for os. Okay, så bliver vi her og tager en Long Rest.
+
 ### Slag i Foundry
 
 - 17.28 · Investigation Check: **7** (1d20 + 2)
@@ -523,6 +551,25 @@ Hele referatet: [[Fælles log/2026-11-12|Session 8]]
 - *Nye fund:* **Faldgruben i gangen:** Kip faldt i og fandt **knogler af en dværg**, en **dolk** og en **lille pigesko** med en flettet uldsnor. Skoen har ikke ligget der længe
 
 Wild Faith hvilede en time på afsatsen, mens Kip holdt vagt. Kip trykkede på dem. Kulden kom ind under døren og fra siderne, og med sit mørkesyn kunne Kip se, at vejen gik nedad på den anden side. Kip gjorde ikke. Kip blev stille og sagde en bøn. Kip rakte hende sværdet igen, og hun tabte det med det samme. Kip lagde lys på Leas spyd, og et lyseblåt skær fyldte rummet. Kip så på det friske blod. Da Kip vinkede til den, løftede den den ene frie hånd og prøvede at vinke tilbage.
+
+### Det sagde Kip
+
+Udvalgt fra optagelsen, kortet af og rettet for hørefejl.
+
+- Jeg holder vagt. Jeg synes, du skal sove.
+- Jeg tager hunden med ned.
+- Jeg kigger bebrejdende på døren og tager en kniv frem. Døren er lavet af træ, så jeg pakker kniven væk igen.
+- Jeg vil ned og finde noget solidt, en høtyv eller sådan noget. Spyddet er ikke solidt nok til det, jeg har tænkt mig.
+- Jeg kommer op med høtyven og siger, at nu skal jeg nok få brækket den dør op.
+- Ireena, kan du flytte dig lidt, så jeg kan se alle tegnene? Jeg skal lige tænke. Jeg trykker på stjerne og fuldmåne.
+- Den dør skal vi ikke ind ad. Lad os gå videre. Der er koldt på den anden side, så det er sikkert ikke sundt for os.
+- Som professionel eventyrer giver jeg mig til at undersøge knoglerne.
+- Jeg bliver lidt trist og beder en bøn for ham her.
+- Der er kun en enkelt sko og skeletter hernede, så det må kun være skoen, der faldt ned. Jeg tager den lille pigesko med op. Den er garanteret vigtig.
+- Det var totalt min vilje at falde herned.
+- Jeg kaster lidt lys til dig. Så rækker jeg ned efter sværdet og giver Merian det igen. Det passer bedre i din hånd end nede på gulvet.
+- Jeg tror ikke, at den, der mistede blodet, lever mere. Jeg prøver at vinke til skabningen.
+- Jeg tror faktisk, det er farligt.
 
 ### Slag i Foundry
 
@@ -571,6 +618,28 @@ Kip kastede lys i nordcellen og fandt en løs sten i gulvet.
 - 19.13 · Crossbow, Hand - Attack Roll: **16** (1d20 + 5)
 - 19.13 · Crossbow, Hand - Damage: **8** (1d6 + 3)
 - 19.29 · Deception Check: **26** (1d20 + 6)
+
+## Session 6 (29. oktober 2026)
+
+Hele referatet: [[Fælles log/2026-10-29|Session 6]]
+
+### Det sagde Kip
+
+Udvalgt fra optagelsen, kortet af og rettet for hørefejl.
+
+- Jeg foreslår, at vi går en tur gennem skoven og forlader stien.
+- Jeg undersøger, om døren er låst, og om der er fælder på den.
+- Det kan være, at skatten er derinde. Guld og andre spændende ting.
+- Lad os gøre det demokratisk. Hvem stemmer for, at døren skal forblive låst?
+- Stop lige. Jeg vil godt kigge på de trapper. De ser meget ældre ud end det, vi står i.
+- Mit hår er i forvejen rimelig hvidt, så ingen kan se, at jeg har fået noget ekstra gråt.
+- Jeg går ind i rummet og kaster Light, og så lyser mit ansigt også op.
+- Må jeg godt tage hovedpuden med? Jeg har nok ikke plads til den, så jeg lader den ligge.
+- Jeg foreslår, at jeg går ned til sidst. Jeg fik nogle ret ubehagelige følelser, da jeg gik ud på trappen.
+- Jeg går stille og roligt og kigger mere op på loftet end ned på gulvet.
+- Pælene må være noget religiøst. Måske vil nogen beskytte sig mod ondskab med dem.
+- Jeg er nervøs, så jeg spiser en af rationerne. Nu er der kun 9.
+- Jeg drikker lidt af vinen, mens jeg går ned mod døren.
 
 ## Session 5 (22. oktober 2026)
 

@@ -463,6 +463,21 @@ Hele referatet: [[Fælles log/2026-12-03|Session 11]]
 
 Lea nynnede en vuggevise, og såret lukkede sig. Lea sang et ord hjemmefra, og en ånd løftede Merian ud af hans greb. Kip tog nøglerne, Lea kappen og Merian sølvamuletten.
 
+### Det sagde Lea
+
+Udvalgt fra optagelsen, kortet af og rettet for hørefejl.
+
+- Jeg synger stille.
+- Jeg forsøger lige så stille at liste døren op.
+- Hun har bidmærker i halsen.
+- Har du nogen idé om, hvor lang tid du har været hernede? Og hvad gør han så?
+- Ham inde i cellen, der var syet sammen, fik en pølse, og hun fik også en pølse.
+- Da vi kom ned ad den runde vindeltrappe, gik vi til venstre.
+- Jeg går ved siden af Merian.
+- Vi laver en ring om hende for at beskytte hende.
+- Jeg rører ved Merian og kaster Cure Wounds. Du får 9 HP. Så laver jeg en Vicious Mockery, DC 13.
+- Jeg har seks forskellige spirits, og du har en Bardic Inspiration.
+
 ### Slag i Foundry
 
 - 17.23 · Stealth Check: **20** (1d20 + 1)
@@ -508,6 +523,14 @@ Hele referatet: [[Fælles log/2026-11-19|Session 9]]
 
 Lea tog sin fløjte frem og spillede en stille børnesang, sov sødt lille barn. Lea prøvede at tale til den med hænderne og lod som om hun skrev i sin hånd. Lea læste gåden igen og prøvede en ny orden. Kun det blå skær fra Kips lys på Leas spyd var tilbage, og det nåede ikke længere end en armslængde, før røgen åd det. Lea fandt nøglerne hos Kip, men døren havde intet nøglehul. Lea knælede i dem. Lea drejede fliserne i den orden og trykkede den sidste ned.
 
+### Det sagde Lea
+
+Udvalgt fra optagelsen, kortet af og rettet for hørefejl.
+
+- Vi kommer med gode formål og har ikke ondt i sinde.
+- Jeg kigger på skabningen og smiler sødt til den.
+- Jeg gør tegn med hånden, som om jeg skriver. Kan du skrive?
+
 ### Slag i Foundry
 
 - 17.17 · Performance Check: **15** (1d20 + 7)
@@ -532,6 +555,18 @@ Hele referatet: [[Fælles log/2026-11-12|Session 8]]
 - *Ny viden og regler:* **Leas sten:** lugten er så stærk hernede, at hun ikke længere kan mærke, hvilken retning den kommer fra
 
 Merian sparkede, og Lea skubbede, men den rokkede sig kun en millimeter. Så så Lea på armlænet nedefra og fandt en lille metalstang. Lea trykkede på dem. Kip lagde lys på Leas spyd, og et lyseblåt skær fyldte rummet. I tønderne fandt Lea lemmer.
+
+### Det sagde Lea
+
+Udvalgt fra optagelsen, kortet af og rettet for hørefejl.
+
+- Det rum har jeg undersøgt, og der var ikke noget. Det er også en fængselscelle.
+- I kan kaste rebstigen op til mig, så holder jeg den fast igen.
+- Jeg sætter begge hænder på døren og prøver at skubbe den først mod venstre og så mod højre. Den sidder for fast.
+- Jeg undersøger, om der er en mekanisme, som døren kan åbnes med.
+- Jeg hiver i metalstangen, og så smiler jeg stort.
+- Jeg prøver, om man kan skubbe til månen, og trykker på den i midten.
+- Siden vi kom ned i kælderen, er det blevet rigtig slemt med lugten.
 
 ### Slag i Foundry
 
@@ -569,6 +604,23 @@ Hele referatet: [[Fælles log/2026-10-29|Session 6]]
 - *Nye fund:* **Krypten:** trapperne ned er fyldt med stanken af rådnende kød. En gang fører mod **nord og syd**. Lea siger, at lugten er stærkere end ovenpå, og at den er **stærkest mod syd**
 
 Lea fandt en brun kjole og tog den på. Lea trak vejret ind og sagde, at lugten var stærkere nu end ovenpå.
+
+### Det sagde Lea
+
+Udvalgt fra optagelsen, kortet af og rettet for hørefejl.
+
+- Der stod noget om en dør i et brev, som han advarede kraftigt mod at gå ind ad.
+- Når der ikke er lys, kan jeg ikke se noget som helst. Jeg famler mig frem.
+- Jeg går ned til et spejl og holder kjolen op foran mig for at se, om jeg kan passe den.
+- Jeg leder efter en taske herinde.
+- Jeg tager i hvert fald én pæl.
+- Jeg har taget tre lys og puttet dem ned i min pung.
+- Vi tager vel alle sammen én ration?
+- Det rumsterer ved døren hernede. Kan I høre, hvad det er for en lyd?
+- Jeg bliver stående her, så jeg kan holde lidt øje med det hele.
+- Jeg vil spørge Igor, hvordan han har holdt sig i live så længe.
+- Lugten er stærkere hernede. Den blev stærkere og stærkere, jo længere vi gik ned ad trappen.
+- Der har været noget i huset hele tiden, også ovenpå. Fra vi kom ned i kælderen og til nu, har det ikke forandret sig.
 
 ## Session 5 (22. oktober 2026)
 

@@ -523,6 +523,20 @@ Hele referatet: [[Fælles log/2026-11-12|Session 8]]
 
 Ireena mærkede sin pagt fylde hende igen. Ireena rodede gennem knoglerne og fandt et spyd og en håndøkse, der stadig kunne bruges. Ireena trak sin kappe af frost om sig igen. Ireena prøvede nøglerne fra Igors knippe i en dør, en efter en. Ireena gik hen til gitteret. Ireena havde aldrig set den slags lys. I et hjørne fandt Ireena ti krukker, mærket E. med et nummer og en dato. Ireena ville vente og befri den på vejen ud, når de var færdige med labyrinten.
 
+### Det sagde Ireena
+
+Udvalgt fra optagelsen, kortet af og rettet for hørefejl.
+
+- Jeg kigger over mod tronen for at finde en vej derover.
+- Jeg vil finde en vej ned, så jeg følger efter.
+- Jeg leder i den største bunke knogler efter våben.
+- Jeg undersøger den zombie, jeg fik skudt ned, for at se, om den er helt død.
+- Du kan stille dig op på mine skuldre og komme op på den måde.
+- Jeg går til døren og prøver den ene nøgle efter den anden.
+- Jeg undersøger tronen for at se, om den kan bevæge sig.
+- Jeg ser efter et nøglehul og prøver nøglerne i mit nøgleknippe. Det må tage den tid, det tager.
+- Det lykkedes mig at finde en nøgle, der siger klik. Jeg har en dør, der er klar til at blive åbnet.
+
 ### Slag i Foundry
 
 - 17.33 · Perception Check: **20** (1d20 + 1)
@@ -580,6 +594,17 @@ Hele referatet: [[Fælles log/2026-10-29|Session 6]]
 - *Åbne tråde:* Fra tidligere: Petro og Adela, R.R., mølle-genstanden fra kaminhylden, Lungaris hemmelige rum, og hvorfor Ireena virker "bekendt"
 
 Ireena vågnede med et ryk. I kisten lå børnetøj, og Ireena rakte ud efter bylten. Han så på Ireena og sagde, at hun lignede en, han kendte.
+
+### Det sagde Ireena
+
+Udvalgt fra optagelsen, kortet af og rettet for hørefejl.
+
+- Jeg drømte om et slot, hvor jeg var indkapslet i rav. Det var meget mærkeligt.
+- Jeg kan lave en illusion af, at der er en dør på den anden side af døren.
+- Vi har lånt nogle ting for at kunne forsvare os selv, men vi skal ikke stjæle husejerens ejendele ellers.
+- Jeg håber, at der er en abbed i Krezk. Han lyder som en god mand, man kan stole på.
+- Jeg går ud på gangen og ser efter fælder.
+- Jeg kan ikke se nogen fælder.
 
 ## Session 5 (22. oktober 2026)
 

@@ -506,6 +506,13 @@ Hele referatet: [[Fælles log/2026-12-03|Session 11]]
 
 Varis skubbede lågen til side, så den næsten ikke sagde en lyd. Varis havde ingen pølser tilbage, så han lavede bær og delte ud, og Willa så bedre ud bagefter. Varis holdt hovedet klart, bøjede knæ og takkede for at måtte komme i hans hus. Det var værre med dem, Varis gik med. Varis lagde hænderne på Merian, og varmen kom op gennem ham fra selve jorden, til neglenes flænger lukkede sig. Varis pressede et bær ind mellem Kips læber, mens han hang i grevens greb.
 
+### Det sagde Varis
+
+Udvalgt fra optagelsen, kortet af og rettet for hørefejl.
+
+- Jeg er stadig under hans indflydelse og vil ikke angribe ham. Men jeg synes, han har vist sin pointe, at han er sur, så jeg kaster en healing på Merian.
+- Greven, tror du ikke, vi har klaret os af det nu? Vi behøver ikke at være sure på hinanden. Vi kan jo alle sammen være venner.
+
 ### Slag i Foundry
 
 - 17.23 · Stealth Check: **23** (1d20 + 5)
@@ -533,6 +540,12 @@ Hele referatet: [[Fælles log/2026-11-19|Session 9]]
 
 Varis tog fat i hende og trak, og hun fulgte med, ti fod væk fra cellen. Han skar stof af en kjole og gav det videre, og Varis prøvede at presse det ind i dragens mund, men gassen pressede for hårdt. Varis stoppede stoffet ind i dragens mund igen, og denne gang sad det. Varis gik rummet rundt i mørket. Så knælede Varis og så op. Varis fandt posen med de fine instrumenter frem, og den passede perfekt ned i Pyrax' lægetaske.
 
+### Det sagde Varis
+
+Udvalgt fra optagelsen, kortet af og rettet for hørefejl.
+
+- Jeg kan ikke huske rækkefølgen, men jeg har sat op til stjerne, måne, sol og mørke. Røgen går jeg ud fra er kemisk og ikke magisk.
+
 ### Slag i Foundry
 
 - 17.13 · Athletics Check: **18** (1d20 + 0)
@@ -555,6 +568,14 @@ Hele referatet: [[Fælles log/2026-11-12|Session 8]]
 - *Partiets status ved sessionens slutning (cliffhanger midt i kamp):* **Varis** bærer **rebstigen** og en lille **pose med fine instrumenter** til Pyrax. **Kip** har en **dolk** og en **lille pigesko** fra faldgruben
 
 Varis prøvede at rulle af i faldet og blev standset af en bunke knogler. Varis så pludselig den tomme trone for sig, og han blev sikker på, at han var inviteret til dette hus. Varis fandt fine instrumenter på et af bordene og samlede dem i en lille pose til Pyrax, der forstod sig på den slags.
+
+### Det sagde Varis
+
+Udvalgt fra optagelsen, kortet af og rettet for hørefejl.
+
+- Det, Merian har om halsen, ligner en sol. Måske passer det ned i fordybningen i døren.
+- Jeg vil hente rebstigen den vej, vi kom. Der er fælder, så jeg passer lidt på.
+- Jeg går ind i rummet og kigger på tingene på væggen. Det virker meget forfærdeligt. Kan jeg genkende, hvilke væsener der er blevet undersøgt herinde?
 
 ### Slag i Foundry
 

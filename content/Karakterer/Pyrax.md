@@ -4,7 +4,7 @@ title: Pyrax
 
 <!-- Genereret af cos-rework/dnd-whisper/scripts/publish-karakterer.mjs. Ret kilden i vaulten. -->
 
-Alt det, siden ved om Pyrax: arket fra D&D Beyond, det referaterne siger, og de åbne slag, med den nyeste spilaften øverst. Siden bliver opdateret efter hver spilaften.
+Alt det, siden ved om Pyrax: arket fra D&D Beyond, det referaterne siger, det karakteren har sagt, og de åbne slag, med den nyeste spilaften øverst. Siden bliver opdateret efter hver spilaften.
 
 ## Brug den med en AI
 

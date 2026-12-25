@@ -4,7 +4,7 @@ title: Merian
 
 <!-- Genereret af cos-rework/dnd-whisper/scripts/publish-karakterer.mjs. Ret kilden i vaulten. -->
 
-Alt det, siden ved om Merian: arket fra D&D Beyond, det referaterne siger, og de åbne slag, med den nyeste spilaften øverst. Siden bliver opdateret efter hver spilaften.
+Alt det, siden ved om Merian: arket fra D&D Beyond, det referaterne siger, det karakteren har sagt, og de åbne slag, med den nyeste spilaften øverst. Siden bliver opdateret efter hver spilaften.
 
 ## Brug den med en AI
 
@@ -430,6 +430,17 @@ Hele referatet: [[Fælles log/2026-12-10|Session 12]]
 - *Ny viden og regler:* **Kappen og amuletten:** kappen giver **+1 AC og saves**. Med amuletten forsvandt Merians følelse af at blive set
 
 Merian kom i tanke om vejen derude, hvor noget havde drevet dem mod huset, og om grevens rav mon havde trukket i dem allerede dengang. Ireena så på Merians bid. De små runde sår i halsen var helt rene, som om nogen havde passet på dem, og de så langt mere varige ud end Merians. Først bad Merian om hjælp til sine sår, og bønnen kom stærkere fra Pyrax, end han selv havde ventet. Bag gitrene stod statuerne, og Merian havde mærket det udøde i dem. Kip gik ned på knæ og skød forbi Merian, og den første skikkelse var væk. Lea holdt ham fast i livet, og Merian så isen ligge om ham som en rustning, der kun langsomt smeltede. Merian sad med sølvamuletten i hænderne, og pludselig var følelsen af at blive set væk.
+
+### Det sagde Merian
+
+Udvalgt fra optagelsen, kortet af og rettet for hørefejl.
+
+- Dengang vi var ude på vejen, blev vi tvunget mod huset. Måske var det grevens ravsmykke, der blev tiltrukket.
+- Så kan vi muligvis ikke komme op igen dér.
+- Der er udøde i statuerne. Jeg fornemmede det med min sans.
+- Jeg vil gerne beskytte gruppen.
+- Jeg går hen og giver en Lay On Hands.
+- Jeg nåede derhen, og så giver jeg den et slag.
 
 ### Slag i Foundry
 

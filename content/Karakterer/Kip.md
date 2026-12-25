@@ -4,7 +4,7 @@ title: Kip
 
 <!-- Genereret af cos-rework/dnd-whisper/scripts/publish-karakterer.mjs. Ret kilden i vaulten. -->
 
-Alt det, siden ved om Kip: arket fra D&D Beyond, det referaterne siger, og de åbne slag, med den nyeste spilaften øverst. Siden bliver opdateret efter hver spilaften.
+Alt det, siden ved om Kip: arket fra D&D Beyond, det referaterne siger, det karakteren har sagt, og de åbne slag, med den nyeste spilaften øverst. Siden bliver opdateret efter hver spilaften.
 
 ## Brug den med en AI
 
@@ -390,6 +390,23 @@ Hele referatet: [[Fælles log/2026-12-10|Session 12]]
 - *Åbne tråde:* Hvorfor trækkes Ireenas rav mod Kips skår, og hører de sammen?
 
 Kip rystede kulden af sig ved foden af trappen. Kip tog sit ravskår frem. Kip holdt sit skår ud for at se, om det trak mod hende. Kip mærkede intet, mens Ireenas rav ved halsen trak som en magnet mod hans og blev varmere, jo nærmere hun kom. Der er godt rav, og der er ondt rav, sagde Kip og lagde skåret tilbage i brystlommen. I hallen løftede Ireena og Kip låget på kisten. Kip ville noget andet. Kip gik ned på knæ og skød forbi Merian, og den første skikkelse var væk. Kip sendte sin sidste bolt af sted, og den anden skikkelse forsvandt. Kips vandrestok blev til en klinge i hans hånd, og han stak efter den tredje, uden at ramme. Kip faldt. Så huggede hun skikkelsen ned gennem tremmerne og lagde en hånd på Kip. Kip gled ind i skyggen ved en stolpe og blev der. Kip drak healing potionen fra fællesposen, og de tog et kort hvil ved den åbne dør.
+
+### Det sagde Kip
+
+Udvalgt fra optagelsen, kortet af og rettet for hørefejl.
+
+- Jeg rystede kulden af mig. Jeg blev hurtigt forpustet, men jeg kom også hurtigt til mig selv igen.
+- Måske har din familie arkiveret ravet fra greven, ligesom jeg arkiverer det her.
+- Jeg prøver at holde mit rav ud og se, om det trækker hen imod Ireena.
+- Hold jer lidt fra dørene, eller husk på, at der stadig er udøde bag dem.
+- Kunne vi finde en anden måde at befri dem på end at slå dem ihjel? Så længe de er derinde, er de harmløse. Jeg synes, vi skulle vente med at opsøge flere problemer. Begynder vi at angribe dem nu, befrier de sig selv og angriber os.
+- Lad os prøve at undersøge døren.
+- Jeg trækker min armbrøst. Kan jeg skyde den herfra?
+- Jeg går ned på knæ, og så skyder jeg.
+- Jeg pakker min armbrøst væk. Jeg kan ikke bruge den mere.
+- Jeg bruger min Heroic Inspiration.
+- Jeg har rejst mig op, går 10 fod hen til stolpen, læner mig op ad den og går i defensiven.
+- Jeg fortsætter med at gemme mig og dukke mig.
 
 ### Slag i Foundry
 

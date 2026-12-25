@@ -4,7 +4,7 @@ title: Lea
 
 <!-- Genereret af cos-rework/dnd-whisper/scripts/publish-karakterer.mjs. Ret kilden i vaulten. -->
 
-Alt det, siden ved om Lea: arket fra D&D Beyond, det referaterne siger, og de åbne slag, med den nyeste spilaften øverst. Siden bliver opdateret efter hver spilaften.
+Alt det, siden ved om Lea: arket fra D&D Beyond, det referaterne siger, det karakteren har sagt, og de åbne slag, med den nyeste spilaften øverst. Siden bliver opdateret efter hver spilaften.
 
 ## Brug den med en AI
 
@@ -434,6 +434,17 @@ Hele referatet: [[Fælles log/2026-12-10|Session 12]]
 - *Åbne tråde:* Fra tidligere: vejen op gennem huset, hvem Bela er, den røde væske og Ireenas forbandelse, landsbyboeren tappet for blod, grevens kort, hvem der har knælet ved alteret, stemmen der takkede Lea, Morninglord i mørket, hvad skabningen er og om den kan reddes, krukkerne mærket E., hvem J. S. er, Igors andre nøgler, kannibalerne i cellerne, hvem der sad i stenstolen, den åbne sarkofag, Krezk og abbeden, Petro og Adela, R.R., mølle-genstanden fra kaminhylden, Lungaris hemmelige rum, og hvorfor Ireena virker "bekendt"
 
 Pyrax tilbød at gå op med hende og passe på hende, og Lea lagde en kappe om hendes skuldre. Lea holdt ham fast i livet, og Merian så isen ligge om ham som en rustning, der kun langsomt smeltede. Leas hån bed ikke på den, så hun kaldte lyset ned over den. Lea svøbte sig i den sorte kappe, for der var køligt hernede.
+
+### Det sagde Lea
+
+Udvalgt fra optagelsen, kortet af og rettet for hørefejl.
+
+- På billedet så jeg bunken af støv med en medaljon. Er det dér, ravet er?
+- Jeg rykkede det nederste af den lysebrune kjole af og proppede det i.
+- Jeg gør klar til en Vicious Mockery, hvis Merian bliver angrebet.
+- Jeg siger til Kip: Kom ned og stå bag mig.
+- Jeg laver en Vicious Mockery: Hold kæft, du ser tyndslidt ud. Den skal lave et Wisdom Save, DC 13.
+- Vicious Mockery duer ikke rigtig, så vi prøver Sacred Flame. Den fik 4 radiant damage. Nu har jeg fundet noget, der virker.
 
 ### Slag i Foundry
 

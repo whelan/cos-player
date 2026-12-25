@@ -4,7 +4,7 @@ title: Ireena
 
 <!-- Genereret af cos-rework/dnd-whisper/scripts/publish-karakterer.mjs. Ret kilden i vaulten. -->
 
-Alt det, siden ved om Ireena: arket fra D&D Beyond, det referaterne siger, og de åbne slag, med den nyeste spilaften øverst. Siden bliver opdateret efter hver spilaften.
+Alt det, siden ved om Ireena: arket fra D&D Beyond, det referaterne siger, det karakteren har sagt, og de åbne slag, med den nyeste spilaften øverst. Siden bliver opdateret efter hver spilaften.
 
 ## Brug den med en AI
 
@@ -421,6 +421,25 @@ Hele referatet: [[Fælles log/2026-12-10|Session 12]]
 - *Åbne tråde:* Fra tidligere: vejen op gennem huset, hvem Bela er, den røde væske og Ireenas forbandelse, landsbyboeren tappet for blod, grevens kort, hvem der har knælet ved alteret, stemmen der takkede Lea, Morninglord i mørket, hvad skabningen er og om den kan reddes, krukkerne mærket E., hvem J. S. er, Igors andre nøgler, kannibalerne i cellerne, hvem der sad i stenstolen, den åbne sarkofag, Krezk og abbeden, Petro og Adela, R.R., mølle-genstanden fra kaminhylden, Lungaris hemmelige rum, og hvorfor Ireena virker "bekendt"
 
 Ireena og Pyrax kom løbende ned ad de slidte trin med sværdene oppe, for de havde hørt kampen. Jeg er klar til at hjælpe jer, sagde Ireena. Ireena havde haft sit, siden hun blev født, og det havde beskyttet hende hele livet. Kip mærkede intet, mens Ireenas rav ved halsen trak som en magnet mod hans og blev varmere, jo nærmere hun kom. Du tager dit, og jeg tager mit, sagde Ireena. Ireena så på Merians bid. Hej, jeg hedder Ireena. Fryser du, spurgte Ireena. I hallen løftede Ireena og Kip låget på kisten. Han har ikke passet på sine ting, sagde Ireena. Ireena ville ødelægge dem, måske med deres pæle. Fra Ireenas hånd fløj en perle af mørkt rav på størrelse med en fingerspids, med noget krøllet sammen indeni som et insekt. Da Ireena huggede den fjerde, lyste ravet om hendes hals op, og klingen lyste med det. Midt i det hele rørte ulvehjelmene på sig hos Varis og Ireena. Min rav vil gerne beskytte mig, sagde Ireena, så jeg stoler på den. Den sjette ramte Ireena to gange med sin kolde hånd, og hendes skjold af tro brast.
+
+### Det sagde Ireena
+
+Udvalgt fra optagelsen, kortet af og rettet for hørefejl.
+
+- Jeg kommer ned ad trappen. Hvad sker der? Jeg er klar til at hjælpe jer.
+- Mit rav har beskyttet mig hele mit liv. Hvis dit har været grevens, og han er ond, så kan det jo ikke være af det gode. De ligner hinanden, men det er ikke det samme stykke rav.
+- Jeg kan mærke, at mit rav bliver varmere, når det kommer tættere på dig. Vi må spørge nogle klogere præster, hvis vi møder dem. Indtil da synes jeg, vi skal lade det være.
+- Jeg synes, du tager dit rav, og jeg tager mit. Det er mit kæreste eje, der minder mig om min barndom og mine forældre.
+- Jeg kan ikke mærke noget giftigt eller ondt ved dine bid, men jeg vil gerne heale dig for 5 HP.
+- Er der flere rum hernede? Det synes jeg, vi skal undersøge.
+- Jeg går hen til hende, sætter mig på hug i øjenhøjde og siger hej, jeg hedder Ireena. Må jeg undersøge dig?
+- Det er koldt hernede. Vi må finde noget varmt tøj til dig, og du skal med hen til en landsby eller et hus, hvor vi kan få dig varmet op.
+- Hvor bor din mor? Kender du Igor? Hvor lang tid har du været hernede? Har han gjort noget ondt ved dig?
+- Jeg lukker kisten, går over til døren og mærker, om den er låst.
+- Kan vi ødelægge de der statuer?
+- Jeg går hen til den, bruger min bonus action på Shield of Faith og angriber den med mit sværd. Så giver jeg den også en Divine Smite.
+- Jeg stiller mig foran gruppen for at beskytte den, og så kaster jeg Eldritch Blast. I kan se det samme mørke, som den udøde er lavet af, og at det også er der, mine spells kommer fra.
+- Er det en af de gange, hvor mit rav går ind og redder mig? Jeg kan mærke, at det gerne vil beskytte mig, så jeg stoler på det. Det har det gjort mange gange før i mit liv.
 
 ### Slag i Foundry
 

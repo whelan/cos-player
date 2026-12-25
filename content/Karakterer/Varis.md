@@ -4,7 +4,7 @@ title: Varis
 
 <!-- Genereret af cos-rework/dnd-whisper/scripts/publish-karakterer.mjs. Ret kilden i vaulten. -->
 
-Alt det, siden ved om Varis: arket fra D&D Beyond, det referaterne siger, og de åbne slag, med den nyeste spilaften øverst. Siden bliver opdateret efter hver spilaften.
+Alt det, siden ved om Varis: arket fra D&D Beyond, det referaterne siger, det karakteren har sagt, og de åbne slag, med den nyeste spilaften øverst. Siden bliver opdateret efter hver spilaften.
 
 ## Brug den med en AI
 
@@ -460,6 +460,17 @@ Hele referatet: [[Fælles log/2026-12-10|Session 12]]
 - *Kampe:* **Seks gennemsigtige skikkelser fra statuerne:** da døren blev åbnet, gled den første ud gennem tremmerne, og der kom en ny for hver runde, **6** i alt. **Kip** gav dødsstødet til de to første med sine snigskud. Den tredje greb **Kip** med et kritisk slag på **26 skade**, og han faldt. **Merian** huggede den ned gennem tremmerne. **Ireenas smite** fældede den fjerde, og hun gav også den femte dødsstødet. Den sjette ramte Ireena to gange, før **Varis** dræbte den med dolken og **Dreadful Strike**
 
 Varis skød først. Midt i det hele rørte ulvehjelmene på sig hos Varis og Ireena. Varis havde lært at vride armen ind mellem tremmerne, og med dolken gjorde han det af med den sidste.
+
+### Det sagde Varis
+
+Udvalgt fra optagelsen, kortet af og rettet for hørefejl.
+
+- Jeg fortæller Pyrax og Ireena, at vi også fandt en lille pige nede i en af fangekældrene. Vi har prøvet at undersøge hende, men måske er I bedre til det.
+- Jeg prøver at skyde. Kan man ramme med noget fysisk mod en, der kan gå igennem tremmerne?
+- Jeg bruger min bonus action på at flytte Hunter's Mark.
+- Jeg forsøger at skyde med min sidste pil.
+- Jeg går hen på den anden side og forsøger at ramme med min dolk. Nu har jeg fundet teknikken.
+- Jeg bruger Dreadful Strike. Rammer jeg med et våben, giver den 2d6 ekstra skade.
 
 ### Slag i Foundry
 

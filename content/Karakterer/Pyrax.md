@@ -474,6 +474,20 @@ Hele referatet: [[Fælles log/2026-10-29|Session 6]]
 
 Pyrax gik ind i et rum, hvor sarkofager stod i en række.
 
+### Det sagde Pyrax
+
+Udvalgt fra optagelsen, kortet af og rettet for hørefejl.
+
+- Jeg prikker Kip på skulderen. Er det nu en god idé at åbne den dør? Det er en stor, solid jerndør.
+- Guld og alt sådan noget er ikke noget, man skal bruge i den gode sags tjeneste.
+- Hvis du absolut vil låse døren op, må du gøre det, du må gøre. Jeg bestemmer jo ikke over det.
+- Jeg tager pungen op helt åbenlyst og hænger den i mit bælte. Så åbner jeg brevet og læser det.
+- De 100 guld skulle gå til et formål hos abbeden. Jeg gør opmærksom på, at pungen hænger i mit bælte.
+- I ser en drage, der er fuldstændig hvid i hovedet. Hænderne ryster, og øjnene kører rundt.
+- Merian, du har ikke Darkvision, vel? Har du en sten, jeg kan kaste Light på, så du kan bruge den?
+- Skal vi bekæmpe ondskab? Nu er jeg bange.
+- Jeg har engang hørt en historie om, at man skal slå en pæl gennem hjertet på en vampyr, hvis den skal dø. Hvad en vampyr præcis er, er jeg ikke sikker på.
+
 ## Session 5 (22. oktober 2026)
 
 Hele referatet: [[Fælles log/2026-10-22|Session 5]]

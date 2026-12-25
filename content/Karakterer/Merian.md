@@ -465,6 +465,17 @@ Hele referatet: [[Fælles log/2026-12-03|Session 11]]
 
 Merian lukkede øjnene og lyttede efter det, kun hun kan mærke. Så pegede han på Merian. Merians klinge ramte, og hendes medaljon blev varm og sendte sit lys over i stålet. Varis lagde hænderne på Merian, og varmen kom op gennem ham fra selve jorden, til neglenes flænger lukkede sig. Merian hang i den sidste tråd og slog alligevel igen. Lea sang et ord hjemmefra, og en ånd løftede Merian ud af hans greb. I Kips lys skinnede Merians medaljon endnu stærkere, og hendes næste hug gik dybt. Så faldt Merians klinge en sidste gang, med alt hendes lys i sig, og greven smuldrede. Kip tog nøglerne, Lea kappen og Merian sølvamuletten.
 
+### Det sagde Merian
+
+Udvalgt fra optagelsen, kortet af og rettet for hørefejl.
+
+- Kan jeg høre barnegråd? Så går jeg videre.
+- Vi er venner. Jeg tager i døren og finder ud af, at den er låst. Er der nogen, der kan låse den op?
+- Vi er heller ikke begejstrede for at være hernede, men vi hørte jo, at et barn var hernede.
+- Hvad skal vi gøre? Skal vi gå op med hende?
+- Jeg tror, jeg vil angribe ham.
+- Jeg er tæt på at dø uanset hvad, så jeg bruger en Divine Smite.
+
 ### Slag i Foundry
 
 - 17.23 · Stealth Check: **15** (1d20 + 0)
@@ -547,6 +558,23 @@ Hele referatet: [[Fælles log/2026-11-12|Session 8]]
 
 Merian sprang ned i graven og landede blandt menneskeknogler, høtyve og knækkede redskaber. Merian kom op på afsatsen og så nærmere på den. Merian sparkede, og Lea skubbede, men den rokkede sig kun en millimeter. Merian så blod på sine hænder. Efter ti minutter slap blodet Merian. Merian løftede sværdet for at hugge kæden over.
 
+### Det sagde Merian
+
+Udvalgt fra optagelsen, kortet af og rettet for hørefejl.
+
+- Jeg samler rebstigen op.
+- Jeg undersøger tronen og området rundt om den.
+- Jeg er lidt betænkelig ved at røre den.
+- Er der noget skjult ved tronen? Har jeg nogensinde hørt om sådan en? Det er ikke en trone, man selv har lyst til at sætte sig i.
+- Jeg prøver at sparke døren ind.
+- Men så kan vi jo ikke komme ud igen.
+- Det er et forfærdeligt sted, det her. Det er fuldt af puls og blod. Jeg er rimelig chokeret.
+- Jeg taber sværdet med det samme.
+- Jeg skammer mig lidt, tager sværdet op og skynder mig hen til døren.
+- Det føles helt forfærdeligt. Jeg vil helst ikke snakke om det.
+- Hvem er du? Vil det væsen gøre os noget ondt?
+- Jeg taler mildt til skabningen, låser op og åbner døren.
+
 ### Slag i Foundry
 
 - 17.36 · Athletics Check: **19** (1d20 + 5)
@@ -588,6 +616,20 @@ Merians klinge flammede op med hellig kraft. Merian så på bidemærket på Iree
 - 18.55 · Crossbow, Hand - Damage: **5** (1d6 + 0)
 - 19.12 · Greatsword - Attack Roll: **6** (1d20 + 5)
 - 19.22 · Medicine Check: **11** (1d20 + 3)
+
+## Session 6 (29. oktober 2026)
+
+Hele referatet: [[Fælles log/2026-10-29|Session 6]]
+
+### Det sagde Merian
+
+Udvalgt fra optagelsen, kortet af og rettet for hørefejl.
+
+- Siger du det til mig, så går jeg bare med.
+- Det er mystisk, at her ligger ti forholdsvis friske madrationer.
+- Jeg prøver at lytte til døren.
+- Kan jeg høre, om der kun er én, så vinker jeg de andre hen til mig.
+- De andre holder sig væk, så jeg åbner døren.
 
 ## Session 5 (22. oktober 2026)
 

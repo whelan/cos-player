@@ -17,6 +17,7 @@ Kun mappen `content/` er interessant. Resten af repoet er koden, der bygger hjem
 | Fil eller mappe | Hvad det er |
 |---|---|
 | `content/Fælles log/` | Et referat pr. spilaften, navngivet efter datoen (fx `2026-11-12.md`) |
+| `content/Karakterer/` | En side pr. karakter med ark, items, spells, slag og det, referaterne siger om den |
 | `content/Personer.md` | Dem I kender ved navn, og det I ved om dem |
 | `content/Steder og ord.md` | Byer, steder, ord og ting I er stødt på |
 | `content/handouts/` | De breve og dokumenter, I har fundet ved bordet |

@@ -11,7 +11,11 @@ revealed: 2026-11-26
 
 # Unsent Letters to Lord Strahd
 
+<div class="stage">
+
 *A bundle of letters tied with a string, every one folded and none of them sealed. Three lie on top. The hand begins wide and careful and grows smaller with each sheet.*
+
+</div>
 
 <div class="letter-header">My Lord Strahd,</div>
 

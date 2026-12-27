@@ -43,8 +43,6 @@ The rite must be walked the way the ceiling walks it — the star given the firs
 
 <div class="book-page">
 
-*A loose sheet, folded into the back of the journal. Newer ink.*
-
 Igor still asks after Krezk. I promised him the bells and the wall and his own people, once she was well again. He believes it. He is the only one in this house who still believes anything I say.
 
 </div>

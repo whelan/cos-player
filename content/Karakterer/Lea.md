@@ -105,6 +105,7 @@ Arket er fra 17. december 2026. Feltet `readme` forklarer din AI, hvordan det sk
   "Halfling"
  ],
  "resistances": [],
+ "immunities": [],
  "senses": [],
  "spellSlots": [
   {

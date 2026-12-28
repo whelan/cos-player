@@ -115,8 +115,9 @@ Arket er fra 17. december 2026. Feltet `readme` forklarer din AI, hvordan det sk
   "Necrotic",
   "Radiant"
  ],
+ "immunities": [],
  "senses": [
-  "Darkvision"
+  "Darkvision 60 ft."
  ],
  "spellSlots": [],
  "spells": [

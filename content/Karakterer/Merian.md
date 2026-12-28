@@ -46,8 +46,8 @@ Arket er fra 17. december 2026. Feltet `readme` forklarer din AI, hvordan det sk
  "proficiencyBonus": 2,
  "abilities": {
   "STR": {
-   "score": 18,
-   "modifier": 4
+   "score": 16,
+   "modifier": 3
   },
   "DEX": {
    "score": 10,
@@ -66,7 +66,7 @@ Arket er fra 17. december 2026. Feltet `readme` forklarer din AI, hvordan det sk
    "modifier": 1
   },
   "CHA": {
-   "score": 17,
+   "score": 16,
    "modifier": 3
   }
  },
@@ -105,6 +105,7 @@ Arket er fra 17. december 2026. Feltet `readme` forklarer din AI, hvordan det sk
   "Halfling"
  ],
  "resistances": [],
+ "immunities": [],
  "senses": [],
  "spellSlots": [
   {
@@ -165,22 +166,6 @@ Arket er fra 17. december 2026. Feltet `readme` forklarer din AI, hvordan det sk
    "components": "V, S, M (a flask of Holy Water worth 25+ GP, which the spell consumes)",
    "duration": "10 Minutes",
    "concentration": true
-  },
-  {
-   "name": "Rune Strike",
-   "level": 1,
-   "school": "Evocation",
-   "source": "Class feature",
-   "prepared": true,
-   "castingTime": "Bonus Action",
-   "range": "Self",
-   "components": "V",
-   "duration": "Instantaneous",
-   "withoutSlot": {
-    "max": 1,
-    "used": 0,
-    "resets": "Long Rest"
-   }
   },
   {
    "name": "Shield of Faith",
@@ -378,12 +363,6 @@ Arket er fra 17. december 2026. Feltet `readme` forklarer din AI, hvordan det sk
    "name": "Channel Divinity",
    "max": 2,
    "used": 1,
-   "resets": "Long Rest"
-  },
-  {
-   "name": "Death Coil: Dice Pool",
-   "max": 4,
-   "used": 0,
    "resets": "Long Rest"
   }
  ],

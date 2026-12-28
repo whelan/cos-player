@@ -81,6 +81,7 @@ Arket er fra 10. december 2026. Feltet `readme` forklarer din AI, hvordan det sk
   "Wisdom"
  ],
  "proficiencies": [
+  "Calligrapher's Supplies",
   "Glassblower's Tools",
   "Light Armor",
   "Medicine",
@@ -100,8 +101,9 @@ Arket er fra 10. december 2026. Feltet `readme` forklarer din AI, hvordan det sk
  "resistances": [
   "Cold"
  ],
+ "immunities": [],
  "senses": [
-  "Darkvision"
+  "Darkvision 60 ft."
  ],
  "spellSlots": [
   {
@@ -351,10 +353,6 @@ Arket er fra 10. december 2026. Feltet `readme` forklarer din AI, hvordan det sk
   },
   {
    "name": "Darkvision",
-   "source": "Species"
-  },
-  {
-   "name": "Draconic Flight",
    "source": "Species"
   },
   {

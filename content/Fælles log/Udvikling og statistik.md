@@ -1,6 +1,5 @@
 ---
 title: "Wild Faith — Udvikling og statistik"
-date: Udvikling og statistik
 tags:
   - fælles-log
 ---

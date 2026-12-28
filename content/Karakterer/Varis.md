@@ -107,8 +107,11 @@ Arket er fra 17. december 2026. Feltet `readme` forklarer din AI, hvordan det sk
   "Halfling"
  ],
  "resistances": [],
+ "immunities": [
+  "Magical Sleep"
+ ],
  "senses": [
-  "Darkvision"
+  "Darkvision 240 ft."
  ],
  "spellSlots": [
   {

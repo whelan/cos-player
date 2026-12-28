@@ -1,6 +1,5 @@
 ---
 title: "Session Anbefalinger"
-date: Anbefalinger
 tags:
   - fælles-log
 ---
@@ -18,7 +17,7 @@ Jeg har spurgt AI om, hvad det er vi gør henholdsvis godt og dårligt og anbefa
 - Vuggevisen og Varis' pølser fik [[Personer#Skabningen i torturkammeret|skabningen]] til at falde til ro (session 9).
 - I løste gåden med stjernerne, da I endelig fandt de slidte fordybninger foran alteret (session 9).
 - I vækkede Igor stille og roligt, fik ham til at fortælle om [[Personer#Grev Lugosi|grevens]] eksperiment, og han lovede at passe på huset (session 13).
-- Ånden ved Sir Spensers kiste fik svaret et løfte i første forsøg og gav jer sin velsignelse (session 13).
+- Ånden ved [[Personer#Sir Spenser|Sir Spensers]] kiste fik svaret et løfte i første forsøg og gav jer sin velsignelse (session 13).
 
 **2. I samler spor grundigt.** Brevene fra [[Personer#Kendt af omtale|Strahd]], [[Personer#Elizabeth Lugosi|Elizabeth]], [[Personer#Doctor John Seward|Seward]] og greven, årstallet [[Steder og ord#723|723]], støvet over den friske mad, J. S. på kniven og E. på krukkerne. Gruppen har et godt billede af husets historie.
 
@@ -57,7 +56,7 @@ Jeg har spurgt AI om, hvad det er vi gør henholdsvis godt og dårligt og anbefa
 - Ireena åbnede alle ti krukker (session 8).
 - Kip rørte ved dragehovedet (session 9) og udløste gasfælden.
 - Pælen ved nordporten blev trukket ud (session 8), og porten faldt i.
-- Merian løb ud på gitteret i grevens hule og faldt igennem (session 13).
+- Merian løb ud på gitteret i [[Steder og ord#Grevens hule|grevens hule]] og faldt igennem (session 13).
 - Spindet ved den ødelagte sarkofag blev rørt, og edderkoppen kom ned fra loftet (session 13).
 
 **2. I starter kampe, I ikke behøvede.** Ireenas Eldritch Blast mod den bundne skikkelse vækkede kannibalerne og kostede hende forbandelsen. Merian løftede sværdet uden varsel, og skabningen gik til angreb.

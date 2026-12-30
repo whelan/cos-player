@@ -14,7 +14,7 @@ Giv din AI linket til tekstfilen, eller åbn den og kopiér det hele: **[Merian 
 
 ## Karakterark
 
-Arket er fra 17. december 2026. Feltet `readme` forklarer din AI, hvordan det skal læses.
+Arket er fra 29. december 2026. Feltet `readme` forklarer din AI, hvordan det skal læses.
 
 ```json
 {
@@ -220,6 +220,7 @@ Arket er fra 17. december 2026. Feltet `readme` forklarer din AI, hvordan det sk
    "name": "Longsword",
    "quantity": 1,
    "type": "Longsword",
+   "equipped": true,
    "damage": "1d8 Slashing",
    "properties": [
     "Versatile",
@@ -243,7 +244,6 @@ Arket er fra 17. december 2026. Feltet `readme` forklarer din AI, hvordan det sk
    "name": "Greatsword",
    "quantity": 1,
    "type": "Greatsword",
-   "equipped": true,
    "damage": "2d6 Slashing",
    "properties": [
     "Heavy",
@@ -354,19 +354,19 @@ Arket er fra 17. december 2026. Feltet `readme` forklarer din AI, hvordan det sk
  ],
  "limitedUses": [
   {
-   "name": "Lay On Hands: Healing Pool",
-   "max": 15,
-   "used": 14,
-   "resets": "Long Rest"
-  },
-  {
    "name": "Channel Divinity",
    "max": 2,
    "used": 1,
    "resets": "Long Rest"
+  },
+  {
+   "name": "Lay On Hands: Healing Pool",
+   "max": 15,
+   "used": 14,
+   "resets": "Long Rest"
   }
  ],
- "sheetChanged": "2026-12-17T18:39:10.207Z"
+ "sheetChanged": "2026-12-29T15:42:49.689Z"
 }
 ```
 

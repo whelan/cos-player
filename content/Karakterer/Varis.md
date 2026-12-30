@@ -111,7 +111,7 @@ Arket er fra 17. december 2026. Feltet `readme` forklarer din AI, hvordan det sk
   "Magical Sleep"
  ],
  "senses": [
-  "Darkvision 240 ft."
+  "Darkvision 120 ft."
  ],
  "spellSlots": [
   {
